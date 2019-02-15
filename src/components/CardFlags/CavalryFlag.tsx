@@ -1,5 +1,4 @@
 import React from 'react';
-import './CardFlags.css';
 import lightImg from './assets/type/cavalry-light.png';
 import mediumImg from './assets/type/cavalry-medium.png';
 import heavyImg from './assets/type/cavalry-heavy.png';
